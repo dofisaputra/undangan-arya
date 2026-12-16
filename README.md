@@ -91,6 +91,6 @@ dan atur DNS di registrar.
 
 ## Catatan aset
 
-- `assets/audio/backsound.mp3` disalin dari project sebelumnya; ganti dengan lagu pilihan sendiri jika perlu.
+- `assets/audio/beautiful-in-white.mp3` adalah lagu latar (3:48, ~107 kbps). Ganti file ini jika ingin lagu lain.
 - Gambar `assets/images/` (mobile) dan `assets/images_hd/` (HD) memakai nama file yang sama.
 - `assets/images/batik.svg` adalah sumber tile batik; versi `.webp` dipakai di situs.
