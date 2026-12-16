@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Arya &amp; Titin</title>
+    <meta name="title" content="Undangan Pernikahan Arya & Titin">
+    <meta name="description"
+        content="Dengan memohon Rahmat dan Ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami — Arya & Titin, Jumat, 25 Desember 2026.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arya & Titin">
+    <meta property="og:title" content="Undangan Pernikahan Arya & Titin">
+    <meta property="og:description"
+        content="Dengan memohon Rahmat dan Ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami — Jumat, 25 Desember 2026.">
+    <meta property="og:locale" content="id_ID">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="gunungan.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="locked">
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+        <source src="assets/audio/backsound.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-control" class="music-control" aria-label="Musik latar">
+        <i class="fas fa-compact-disc"></i>
+    </button>
+
+    <!-- Cover Page -->
+    <section id="cover" class="cover">
+        <div class="cover-slideshow">
+            <div class="cover-slide active"
+                style="--bg-mobile: url('assets/images/cover-1.webp'); --bg-desktop: url('assets/images_hd/cover-1.webp');">
+            </div>
+            <div class="cover-slide"
+                style="--bg-mobile: url('assets/images/cover-2.webp'); --bg-desktop: url('assets/images_hd/cover-2.webp');">
+            </div>
+            <div class="cover-slide"
+                style="--bg-mobile: url('assets/images/cover-3.webp'); --bg-desktop: url('assets/images_hd/cover-3.webp');">
+            </div>
+        </div>
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="subtitle">Pernikahan</p>
+            <img src="gunungan.svg" alt="" class="cover-gunungan" id="cover-gunungan" hidden>
+            <h1 class="title-script">Arya &amp; Titin</h1>
+            <p class="date">Jumat, 25 Desember 2026</p>
+            <p class="instruction" id="guest-block" hidden>Kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+            <div class="guest-name" hidden>Tamu Undangan</div>
+            <p class="apology" hidden>*Mohon maaf bila ada kesalahan penulisan nama/gelar</p>
+            <button id="btn-open" class="btn-primary">
+                <i class="fas fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content (Hidden Initially) -->
+    <main id="main-content" class="hidden">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section-dark">
+            <div class="hero-slideshow">
+                <div class="slide active"
+                    style="--bg-mobile: url('assets/images/cover-1.webp'); --bg-desktop: url('assets/images_hd/cover-1.webp');">
+                </div>
+                <div class="slide"
+                    style="--bg-mobile: url('assets/images/cover-2.webp'); --bg-desktop: url('assets/images_hd/cover-2.webp');">
+                </div>
+                <div class="slide"
+                    style="--bg-mobile: url('assets/images/cover-3.webp'); --bg-desktop: url('assets/images_hd/cover-3.webp');">
+                </div>
+            </div>
+            <div class="overlay"></div>
+            <div class="hero-content-wrapper">
+                <div class="hero-top fade-up">
+                    <div class="ornament">
+                        <svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg">
+                            <g stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M 60 140 L 30 140 C 20 140, 15 130, 15 115 C 15 100, 25 95, 20 85 C 15 75, 28 65, 28 55 C 28 45, 40 35, 60 10 C 80 35, 92 45, 92 55 C 92 65, 105 75, 100 85 C 95 95, 105 100, 105 115 C 105 130, 100 140, 90 140 L 60 140 Z"
+                                    stroke-width="1.8" />
+                                <path
+                                    d="M 60 135 L 34 135 C 26 135, 20 127, 20 115 C 20 103, 28 98, 24 90 C 20 82, 31 72, 31 60 C 31 52, 42 42, 60 18 C 78 42, 89 52, 89 60 C 89 72, 100 82, 96 90 C 92 98, 100 103, 100 115 C 100 127, 94 135, 86 135 L 60 135 Z"
+                                    stroke-width="1" />
+                                <path
+                                    d="M 45 135 L 45 110 L 75 110 L 75 135 M 40 110 L 48 102 L 72 102 L 80 110 M 48 102 L 60 93 L 72 102 M 50 135 L 50 116 L 70 116 L 70 135 M 60 135 L 60 116" />
+                                <path d="M 60 93 L 60 45" stroke-width="2" />
+                                <path
+                                    d="M 60 85 C 50 85, 40 75, 30 80 C 25 82, 27 90, 33 88 C 38 86, 45 92, 55 90 M 60 85 C 70 85, 80 75, 90 80 C 95 82, 93 90, 87 88 C 82 86, 75 92, 65 90 M 60 70 C 48 70, 42 58, 32 63 C 28 65, 30 73, 36 71 C 41 69, 48 77, 56 75 M 60 70 C 72 70, 78 58, 88 63 C 92 65, 90 73, 84 71 C 79 69, 72 77, 64 75 M 60 55 C 52 52, 48 43, 38 46 C 34 47, 36 55, 42 53 C 47 51, 52 58, 57 56 M 60 55 C 68 52, 72 43, 82 46 C 86 47, 84 55, 78 53 C 73 51, 68 58, 63 56 M 60 30 C 56 25, 54 20, 60 15 C 66 20, 64 25, 60 30" />
+                                <path
+                                    d="M 26 105 C 32 108, 35 102, 31 98 C 28 95, 22 98, 25 103 C 27 106, 31 104, 30 101 M 94 105 C 88 108, 85 102, 89 98 C 92 95, 98 98, 95 103 C 93 106, 89 104, 90 101 M 34 50 C 39 48, 42 53, 39 56 C 36 58, 32 55, 34 51 C 36 49, 38 51, 37 53 M 86 50 C 81 48, 78 53, 81 56 C 84 58, 88 55, 86 51 C 84 49, 82 51, 83 53 "
+                                    stroke-width="0.8" opacity="0.8" />
+                            </g>
+                            <circle cx="57" cy="126" r="1.5" fill="currentColor" />
+                            <circle cx="63" cy="126" r="1.5" fill="currentColor" />
+                            <g fill="currentColor" font-family="'Playfair Display', 'Georgia', serif" font-weight="bold"
+                                font-size="16" text-anchor="middle">
+                                <text x="35" y="105">A</text>
+                                <text x="85" y="105">T</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <p class="subtitle">Kami Mengundang Anda</p>
+                    <h2 class="title-script">Arya &amp; Titin</h2>
+                </div>
+
+                <div class="hero-bottom fade-up">
+                    <div class="hero-date">25 . 12 . 2026</div>
+                    <div class="countdown" id="countdown">
+                        <div class="time-box"><span id="days">00</span>
+                            <p>Hari</p>
+                        </div>
+                        <div class="time-box"><span id="hours">00</span>
+                            <p>Jam</p>
+                        </div>
+                        <div class="time-box"><span id="minutes">00</span>
+                            <p>Menit</p>
+                        </div>
+                        <div class="time-box"><span id="seconds">00</span>
+                            <p>Detik</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section id="quote" class="quote section-light">
+            <div class="container fade-up">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <p class="quote-text">
+                    "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu
+                    sendiri agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."
+                </p>
+                <p class="quote-source">(QS. Ar-Rum: 21)</p>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section id="couple" class="couple section-pattern">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Mempelai</h2>
+                    <div class="ornament-line"></div>
+                </div>
+
+                <div class="couple-wrapper">
+                    <div class="person fade-right">
+                        <div class="person-img-wrapper">
+                            <picture>
+                                <source media="(min-width: 768px)" srcset="assets/images_hd/groom.webp">
+                                <img src="assets/images/groom.webp" alt="Arya Maulana" loading="lazy">
+                            </picture>
+                        </div>
+                        <h3 class="person-name">Arya Maulana</h3>
+                        <p class="person-parents">Putra dari<br>Bapak Afifin &amp; Ibu Rumini</p>
+                        <a href="https://instagram.com/aryamaulana" target="_blank" rel="noopener" class="ig-link"><i
+                                class="fab fa-instagram"></i> @aryamaulana</a>
+                    </div>
+
+                    <div class="ampersand fade-up">&amp;</div>
+
+                    <div class="person fade-left">
+                        <div class="person-img-wrapper">
+                            <picture>
+                                <source media="(min-width: 768px)" srcset="assets/images_hd/bride.webp">
+                                <img src="assets/images/bride.webp" alt="Titin Barokah" loading="lazy">
+                            </picture>
+                        </div>
+                        <h3 class="person-name">Titin Barokah</h3>
+                        <p class="person-parents">Putri dari<br>Bapak Nanto &amp; Ibu Wanti</p>
+                        <a href="https://instagram.com/titinbarokah" target="_blank" rel="noopener" class="ig-link"><i
+                                class="fab fa-instagram"></i> @titinbarokah</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section id="story" class="story section-light">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Kisah Kita</h2>
+                    <div class="ornament-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <p class="timeline-date">13 Maret 2021</p>
+                            <h4 class="timeline-title">Perkenalan</h4>
+                            <p>Tak ada yang menyangka bahwa pertemuan singkat akan menjadi awal dari segalanya. Di dunia
+                                yang luas ini, tidak ada pertemuan yang benar-benar kebetulan. Seiring berjalannya waktu,
+                                kedekatan itu tumbuh dengan sendirinya. Dari obrolan kecil yang sederhana, perlahan hadir
+                                rasa nyaman yang membuat kami ingin saling mengenal lebih jauh. Hingga akhirnya kami
+                                memutuskan menjalin hubungan pada tanggal 13 Maret 2021.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <p class="timeline-date">31 Maret 2025</p>
+                            <h4 class="timeline-title">Lamaran</h4>
+                            <p>Di tanggal 31 Maret 2025, sebuah pertanyaan sederhana namun penuh makna terucap. Dengan
+                                restu dari kedua orang tua, kami resmi mengikat janji untuk menjadi pendamping hidup satu
+                                sama lain. Yang dahulunya hanya angan, kini menjadi langkah nyata menuju satu ikatan
+                                suci. Setiap perjalanan punya ujiannya sendiri, begitu pula kisah kami. Namun dari setiap
+                                masalah yang kami lalui bersama, tumbuh keyakinan yang semakin kuat, bahwa kami adalah
+                                pasangan yang tepat untuk saling menemani melangkah lebih jauh. Bukan untuk hari ini,
+                                tapi untuk seumur hidup yang akan datang.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <p class="timeline-date">25 Desember 2026</p>
+                            <h4 class="timeline-title">Pernikahan</h4>
+                            <p>Kami percaya, bukan karena bertemu lalu berjodoh. Tetapi karena berjodohlah maka Allah
+                                SWT. mempertemukan kami dengan cara terbaik-Nya. Hubungan selama 5 tahun bukan waktu yang
+                                singkat, berbagai fase itu telah kami lewati bersama. Dan dengan penuh rasa syukur, kami
+                                memutuskan untuk mengikrarkan janji suci pernikahan pada Jumat, 25 Desember 2026. Dan
+                                kini, tibalah waktu yang telah dinantikan. Dengan penuh bersyukur kepada Allah SWT, kami
+                                akan mengundang Bapak/Ibu/Saudara/i untuk turut hadir dan memberikan doa restu bagi
+                                perjalanan kami.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Detail Section -->
+        <section id="event" class="event section-pattern">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Detail Acara</h2>
+                    <div class="ornament-line"></div>
+                </div>
+
+                <div class="event-cards">
+                    <div class="event-card glass-card fade-up">
+                        <div class="event-icon"><i class="fas fa-ring"></i></div>
+                        <h3>Akad Nikah</h3>
+                        <p class="event-day">Jumat</p>
+                        <p class="event-date">25 Desember 2026</p>
+                        <p class="event-time">08.00 - 10.00 WIB</p>
+                        <p class="event-location"><strong>Pendopo Kalitan</strong><br>Jl. Kalitan, Purwosari, Solo</p>
+                        <a href="#" target="_blank" rel="noopener" class="btn-outline">
+                            <i class="fas fa-map-marker-alt"></i> Lihat Lokasi
+                        </a>
+                    </div>
+
+                    <div class="event-card glass-card fade-up" style="animation-delay: 0.2s;">
+                        <div class="event-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h3>Resepsi</h3>
+                        <p class="event-day">Jumat</p>
+                        <p class="event-date">25 Desember 2026</p>
+                        <p class="event-time">11.00 - 14.00 WIB</p>
+                        <p class="event-location"><strong>Gedung Graha Saba</strong><br>Jl. Ki Mangunsarkoro, Solo</p>
+                        <a href="#" target="_blank" rel="noopener" class="btn-outline">
+                            <i class="fas fa-map-marker-alt"></i> Lihat Lokasi
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery section-light">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Galeri</h2>
+                    <div class="ornament-line"></div>
+                </div>
+
+                <div class="gallery-carousel fade-up" id="gallery-carousel">
+                    <div class="carousel-track" id="carousel-track"></div>
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                </div>
+
+                <div id="gallery-masonry" class="gallery-masonry"></div>
+            </div>
+        </section>
+
+        <!-- Gift/Transfer Section -->
+        <section id="gift" class="gift section-light">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Kado Digital</h2>
+                    <div class="ornament-line"></div>
+                    <p class="mt-4">Doa restu Anda merupakan karunia terindah bagi kami. Namun jika Anda ingin memberikan
+                        hadiah digital, silakan transfer melalui rekening berikut:</p>
+                </div>
+
+                <div class="gift-cards fade-up">
+                    <div class="gift-card glass-card">
+                        <div class="bank-name">BANK BCA</div>
+                        <div class="account-num" id="rek-groom">1234567890</div>
+                        <div class="account-holder">a.n. Arya Maulana</div>
+                        <button class="btn-outline btn-copy mt-4" data-target="rek-groom">
+                            <i class="far fa-copy"></i> Salin No. Rekening
+                        </button>
+                    </div>
+
+                    <div class="gift-card glass-card">
+                        <div class="bank-name">BANK BCA</div>
+                        <div class="account-num" id="rek-bride">0987654321</div>
+                        <div class="account-holder">a.n. Titin Barokah</div>
+                        <button class="btn-outline btn-copy mt-4" data-target="rek-bride">
+                            <i class="far fa-copy"></i> Salin No. Rekening
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & Guestbook Section -->
+        <section id="rsvp" class="rsvp section-pattern">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title">Ucapan &amp; RSVP</h2>
+                    <div class="ornament-line"></div>
+                </div>
+
+                <div class="rsvp-container glass-card fade-up">
+                    <form id="rsvp-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="attendance">Kehadiran</label>
+                            <select id="attendance" required>
+                                <option value="" disabled selected>Apakah Anda akan hadir?</option>
+                                <option value="hadir">Ya, Saya akan hadir</option>
+                                <option value="tidak">Maaf, Saya tidak bisa hadir</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ucapan &amp; Doa</label>
+                            <textarea id="message" rows="4" placeholder="Tuliskan ucapan dan doa untuk mempelai"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Kirim Ucapan</button>
+                    </form>
+                </div>
+
+                <div class="wishes-container glass-card fade-up mt-4">
+                    <h3 class="wishes-title"><i class="fas fa-comments"></i> Doa &amp; Ucapan Tamu</h3>
+                    <div class="wishes-loader" id="wishes-loader">
+                        <i class="fas fa-spinner fa-spin"></i> Memuat ucapan...
+                    </div>
+                    <div class="wishes-list hidden" id="wishes-list"></div>
+                    <div class="wishes-empty hidden" id="wishes-empty">
+                        Belum ada ucapan. Jadilah yang pertama memberikan doa restu!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container fade-up">
+                <div class="ornament">
+                    <svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg">
+                        <g stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path
+                                d="M 60 140 L 30 140 C 20 140, 15 130, 15 115 C 15 100, 25 95, 20 85 C 15 75, 28 65, 28 55 C 28 45, 40 35, 60 10 C 80 35, 92 45, 92 55 C 92 65, 105 75, 100 85 C 95 95, 105 100, 105 115 C 105 130, 100 140, 90 140 L 60 140 Z"
+                                stroke-width="1.8" />
+                            <path
+                                d="M 60 135 L 34 135 C 26 135, 20 127, 20 115 C 20 103, 28 98, 24 90 C 20 82, 31 72, 31 60 C 31 52, 42 42, 60 18 C 78 42, 89 52, 89 60 C 89 72, 100 82, 96 90 C 92 98, 100 103, 100 115 C 100 127, 94 135, 86 135 L 60 135 Z"
+                                stroke-width="1" />
+                            <path
+                                d="M 45 135 L 45 110 L 75 110 L 75 135 M 40 110 L 48 102 L 72 102 L 80 110 M 48 102 L 60 93 L 72 102 M 50 135 L 50 116 L 70 116 L 70 135 M 60 135 L 60 116" />
+                            <path d="M 60 93 L 60 45" stroke-width="2" />
+                            <path
+                                d="M 60 85 C 50 85, 40 75, 30 80 C 25 82, 27 90, 33 88 C 38 86, 45 92, 55 90 M 60 85 C 70 85, 80 75, 90 80 C 95 82, 93 90, 87 88 C 82 86, 75 92, 65 90 M 60 70 C 48 70, 42 58, 32 63 C 28 65, 30 73, 36 71 C 41 69, 48 77, 56 75 M 60 70 C 72 70, 78 58, 88 63 C 92 65, 90 73, 84 71 C 79 69, 72 77, 64 75 M 60 55 C 52 52, 48 43, 38 46 C 34 47, 36 55, 42 53 C 47 51, 52 58, 57 56 M 60 55 C 68 52, 72 43, 82 46 C 86 47, 84 55, 78 53 C 73 51, 68 58, 63 56 M 60 30 C 56 25, 54 20, 60 15 C 66 20, 64 25, 60 30" />
+                            <path
+                                d="M 26 105 C 32 108, 35 102, 31 98 C 28 95, 22 98, 25 103 C 27 106, 31 104, 30 101 M 94 105 C 88 108, 85 102, 89 98 C 92 95, 98 98, 95 103 C 93 106, 89 104, 90 101 M 34 50 C 39 48, 42 53, 39 56 C 36 58, 32 55, 34 51 C 36 49, 38 51, 37 53 M 86 50 C 81 48, 78 53, 81 56 C 84 58, 88 55, 86 51 C 84 49, 82 51, 83 53 "
+                                stroke-width="0.8" opacity="0.8" />
+                        </g>
+                        <circle cx="57" cy="126" r="1.5" fill="currentColor" />
+                        <circle cx="63" cy="126" r="1.5" fill="currentColor" />
+                        <g fill="currentColor" font-family="'Playfair Display', 'Georgia', serif" font-weight="bold"
+                            font-size="16" text-anchor="middle">
+                            <text x="35" y="105">A</text>
+                            <text x="85" y="105">T</text>
+                        </g>
+                    </svg>
+                </div>
+                <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir
+                    untuk memberikan doa restu.</p>
+                <h2 class="title-script mt-4">Arya &amp; Titin</h2>
+                <p class="hashtag mt-2">#AryaTitin</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav" class="bottom-nav">
+        <a href="#hero" class="bottom-nav-item active" id="nav-hero">
+            <i class="fas fa-home"></i>
+            <span>Beranda</span>
+        </a>
+        <a href="#couple" class="bottom-nav-item" id="nav-couple">
+            <i class="fas fa-heart"></i>
+            <span>Mempelai</span>
+        </a>
+        <a href="#story" class="bottom-nav-item" id="nav-story">
+            <i class="fas fa-book-open"></i>
+            <span>Cerita</span>
+        </a>
+        <a href="#event" class="bottom-nav-item" id="nav-event">
+            <i class="fas fa-map-location-dot"></i>
+            <span>Lokasi</span>
+        </a>
+        <a href="#gallery" class="bottom-nav-item" id="nav-gallery">
+            <i class="fas fa-images"></i>
+            <span>Galeri</span>
+        </a>
+        <a href="#gift" class="bottom-nav-item" id="nav-gift">
+            <i class="fas fa-gift"></i>
+            <span>Kado</span>
+        </a>
+        <a href="#rsvp" class="bottom-nav-item" id="nav-rsvp">
+            <i class="fas fa-envelope"></i>
+            <span>Ucapan</span>
+        </a>
+    </nav>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox">
+        <div class="lightbox-slider-container">
+            <div id="lightbox-slider" class="lightbox-slider"></div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
