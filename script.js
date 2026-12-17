@@ -18,6 +18,19 @@ document.addEventListener('DOMContentLoaded', () => {
         'groom.webp'
     ];
 
+    // Titik fokus crop (object-position) supaya wajah tidak terpotong di tile & carousel
+    const galleryFocal = {
+        'cover-1.webp': '50% 34%',
+        'gallery-1.webp': '50% 28%',
+        'gallery-2.webp': '50% 28%',
+        'cover-2.webp': '50% 40%',
+        'gallery-3.webp': '50% 42%',
+        'gallery-4.webp': '50% 36%',
+        'cover-3.webp': '50% 34%',
+        'bride.webp': '50% 30%',
+        'groom.webp': '50% 20%'
+    };
+
     const body = document.body;
     const cover = document.getElementById('cover');
     const mainContent = document.getElementById('main-content');
@@ -520,6 +533,8 @@ document.addEventListener('DOMContentLoaded', () => {
         masonry.innerHTML = '';
 
         galleryFiles.forEach((filename, idx) => {
+            const focal = galleryFocal[filename] || '50% 50%';
+
             const slide = document.createElement('div');
             slide.className = 'carousel-slide';
 
@@ -532,6 +547,7 @@ document.addEventListener('DOMContentLoaded', () => {
             slideImg.src = `assets/images/${filename}`;
             slideImg.alt = `Foto galeri ${idx + 1}`;
             slideImg.loading = idx === 0 ? 'eager' : 'lazy';
+            slideImg.style.objectPosition = focal;
 
             slidePicture.appendChild(slideSource);
             slidePicture.appendChild(slideImg);
@@ -558,6 +574,7 @@ document.addEventListener('DOMContentLoaded', () => {
             itemImg.src = `assets/images/${filename}`;
             itemImg.alt = `Foto galeri ${idx + 1}`;
             itemImg.loading = 'lazy';
+            itemImg.style.objectPosition = focal;
 
             itemPicture.appendChild(itemSource);
             itemPicture.appendChild(itemImg);

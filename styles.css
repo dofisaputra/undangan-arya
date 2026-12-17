@@ -823,11 +823,11 @@ h1, h2, h3, h4 {
 .gallery-carousel {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 10;
-    max-height: 450px;
+    max-width: 560px;
+    aspect-ratio: 1 / 1;
     border-radius: 6px;
     overflow: hidden;
-    margin-bottom: 20px;
+    margin: 0 auto 20px;
     background: #1a0e05;
     border: 1px solid var(--line);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
