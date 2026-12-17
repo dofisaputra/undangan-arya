@@ -42,7 +42,6 @@ npx serve .
 | Data | Lokasi |
 |---|---|
 | Jam resepsi | `index.html` (section `#event`) — belum diisi |
-| Username Instagram | `index.html` (link `.ig-link`) |
 | Hashtag | `index.html` (footer) |
 
 Tanggal pernikahan ada di `script.js` (`WEDDING_DATE`) dan teks di `index.html`.

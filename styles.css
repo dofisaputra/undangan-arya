@@ -581,22 +581,6 @@ h1, h2, h3, h4 {
     margin-bottom: 0.9rem;
 }
 
-.ig-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    font-size: 0.74rem;
-    color: var(--accent);
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 2px;
-    transition: var(--transition);
-}
-
-.ig-link:hover {
-    color: var(--accent-soft);
-    border-bottom-color: var(--line-strong);
-}
-
 .ampersand {
     font-family: var(--font-script);
     font-size: 3.2rem;
