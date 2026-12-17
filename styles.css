@@ -769,6 +769,15 @@ h1, h2, h3, h4 {
     margin-bottom: 0.8rem;
 }
 
+.event-note {
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+    opacity: 0.85;
+    margin: -0.45rem 0 0.7rem;
+}
+
 .event-day {
     font-size: 0.85rem;
     font-weight: 600;
@@ -781,6 +790,10 @@ h1, h2, h3, h4 {
     font-size: 1.05rem;
     color: var(--accent);
     margin-bottom: 0.6rem;
+}
+
+.event-date + .event-location {
+    margin-top: 0.9rem;
 }
 
 .event-time {

@@ -37,17 +37,16 @@ Cukup buka `index.html` di browser, atau jalankan server statis:
 npx serve .
 ```
 
-## Data yang masih dummy (ganti sebelum dibagikan)
+## Data yang perlu dicek / dilengkapi
 
 | Data | Lokasi |
 |---|---|
-| Jam & lokasi akad/resepsi | `index.html` (section `#event`) |
-| Link Google Maps | `index.html` (`href="#"` pada tombol "Lihat Lokasi") |
+| Jam resepsi | `index.html` (section `#event`) — belum diisi |
 | Username Instagram | `index.html` (link `.ig-link`) |
-| Rekening kado | `index.html` (section `#gift`) |
 | Hashtag | `index.html` (footer) |
 
 Tanggal pernikahan ada di `script.js` (`WEDDING_DATE`) dan teks di `index.html`.
+Kado digital: DANA `085743142287` a.n. Arya Maulana.
 
 ## Hubungkan Ucapan & RSVP ke Google Sheets
 
