@@ -1359,19 +1359,6 @@ h1, h2, h3, h4 {
     color: var(--accent-soft);
 }
 
-.hashtag {
-    font-family: var(--font-body);
-    font-weight: 600;
-    color: var(--accent);
-    letter-spacing: 2px;
-    font-size: 0.9rem;
-    display: inline-block;
-    padding: 0.2rem 0.85rem;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    background: rgba(201, 162, 39, 0.08);
-}
-
 /* ==========================================================================
    Reveal animations
    ========================================================================== */

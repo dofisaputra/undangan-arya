@@ -42,7 +42,6 @@ npx serve .
 | Data | Lokasi |
 |---|---|
 | Jam resepsi | `index.html` (section `#event`) — belum diisi |
-| Hashtag | `index.html` (footer) |
 
 Tanggal pernikahan ada di `script.js` (`WEDDING_DATE`) dan teks di `index.html`.
 Kado digital: DANA `085743142287` a.n. Arya Maulana.
