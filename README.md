@@ -10,9 +10,9 @@ Tema **Sogan Klasik** dengan latar batik krem-maroon yang disesuaikan dari kain 
 - Kutipan, profil mempelai, kisah (3 babak, teks)
 - Detail akad & resepsi
 - Galeri foto (carousel + mosaic + lightbox, swipe/keyboard)
-- Kado digital dengan tombol salin nomor rekening
-- Ucapan & RSVP (Google Sheets, dengan fallback lokal di browser)
-- Musik latar, navigasi bawah, animasi scroll
+- Kado digital (DANA) dengan tombol salin nomor
+- Ucapan & RSVP tersambung Google Sheets
+- Musik latar (Beautiful in White), navigasi bawah, animasi scroll
 
 ## Struktur
 
@@ -20,12 +20,12 @@ Tema **Sogan Klasik** dengan latar batik krem-maroon yang disesuaikan dari kain 
 index.html
 styles.css
 script.js
-config.js            <- tempel URL Apps Script di sini
+config.js            <- URL Web App Apps Script
 gunungan.svg         <- favicon & ornamen
 assets/
   images/            <- gambar mobile (sampai 900px)
   images_hd/         <- gambar HD (sampai 1800px)
-  audio/backsound.mp3
+  audio/beautiful-in-white.mp3
 apps-script/Code.gs  <- backend Google Sheets
 ```
 
@@ -46,43 +46,37 @@ npx serve .
 Tanggal pernikahan ada di `script.js` (`WEDDING_DATE`) dan teks di `index.html`.
 Kado digital: DANA `085743142287` a.n. Arya Maulana.
 
-## Hubungkan Ucapan & RSVP ke Google Sheets
+## Ucapan & RSVP (Google Sheets)
 
-1. Buat Google Spreadsheet baru. (Sheet `Ucapan` dan `Daftar Tamu` akan dibuat otomatis.)
-2. Buka **Extensions → Apps Script**, hapus isi default, tempel isi `apps-script/Code.gs`, lalu **Save**.
-3. **Deploy → New deployment → Web app**:
-   - *Execute as*: **Me**
-   - *Who has access*: **Anyone**
-   - Deploy, izinkan akses, salin URL yang berakhiran `/exec`.
-4. Tempel URL tersebut ke `config.js`:
+Backend sudah tersambung: URL Web App Apps Script ada di `config.js` (`rsvpScriptUrl`), datanya
+di spreadsheet **RSVP ARYA & TITIN** dengan dua tab:
 
-   ```js
-   window.INVITATION_CONFIG = {
-       rsvpScriptUrl: 'https://script.google.com/macros/s/XXXXXXXX/exec'
-   };
-   ```
+- **Ucapan** — `Timestamp | Nama | Kehadiran | Ucapan` (diisi otomatis dari form tamu)
+- **Daftar Tamu** — `Kode | Nama` (diisi manual)
 
-5. Isi sheet **Daftar Tamu** (baris pertama header, jangan dihapus):
+Untuk link tamu ber-nama, isi **Daftar Tamu** lalu bagikan link dengan parameter `?to=kode`:
 
-   | Kode | Nama |
-   |---|---|
-   | budi | Bapak Budi Santoso |
-   | keluarga-wijaya | Keluarga Bapak Wijaya |
+| Kode | Nama |
+|---|---|
+| budi | Bapak Budi Santoso |
+| keluarga-wijaya | Keluarga Bapak Wijaya |
 
-   Lalu bagikan link dengan parameter: `https://domain-anda/?to=budi`.
-   Jika `?to=` tidak ada, cover menampilkan gunungan dan nama "Tamu Undangan".
+Contoh: `https://dofisaputra.github.io/undangan-arya/?to=budi`.
+Jika `?to=` tidak ada atau kodenya tidak ada di sheet, cover menampilkan gunungan
+dan nama "Tamu Undangan".
 
-Selama `rsvpScriptUrl` masih kosong, ucapan & RSVP disimpan di `localStorage` browser
-(hanya terlihat di perangkat yang sama) — cukup untuk mencoba tampilan.
+Kalau perlu deploy ulang / mengganti backend:
+1. Buat Google Spreadsheet baru (tab dibuat otomatis).
+2. **Extensions → Apps Script**, tempel isi `apps-script/Code.gs`, **Save**.
+3. **Deploy → New deployment → Web app**: *Execute as* **Me**, *Who has access* **Anyone**.
+4. Salin URL `/exec` ke `rsvpScriptUrl` di `config.js`.
 
 ## Hosting di GitHub Pages
 
-```bash
-git remote add origin https://github.com/<username>/<nama-repo>.git
-git push -u origin main
-```
+Repo: `https://github.com/dofisaputra/undangan-arya`
 
-Lalu di repo GitHub: **Settings → Pages → Source: Deploy from a branch → main / (root)**.
+Situs statis, cukup di repo GitHub: **Settings → Pages → Source: Deploy from a branch → main / (root)**.
+URL: `https://dofisaputra.github.io/undangan-arya/`.
 Untuk domain sendiri (mis. `aryatitin.my.id`), tambahkan file `CNAME` berisi domain tersebut
 dan atur DNS di registrar.
 
