@@ -1,6 +1,6 @@
 /**
  * Apps Script backend untuk undangan Arya & Titin.
- * Handle: daftar tamu (GET ?action=guest&to=...), daftar ucapan (GET), kirim ucapan (POST).
+ * Handle: daftar ucapan (GET), kirim ucapan (POST).
  *
  * Cara pakai singkat (detail di README.md):
  * 1. Buat Google Spreadsheet baru.
@@ -12,9 +12,7 @@
  */
 
 const SHEET_WISHES = 'Ucapan';
-const SHEET_GUESTS = 'Daftar Tamu';
 const WISH_HEADERS = ['Timestamp', 'Nama', 'Kehadiran', 'Ucapan'];
-const GUEST_HEADERS = ['Kode', 'Nama'];
 
 function getOrCreateSheet_(name, headers) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -35,26 +33,7 @@ function json_(payload) {
     .setMimeType(ContentService.MimeType.JSON);
 }
 
-function doGet(e) {
-  const action = e && e.parameter ? e.parameter.action : '';
-
-  if (action === 'guest') {
-    const code = String(e.parameter.to || '').trim().toLowerCase();
-    if (!code) return json_({ result: 'not_found' });
-
-    const sheet = getOrCreateSheet_(SHEET_GUESTS, GUEST_HEADERS);
-    const rows = sheet.getDataRange().getValues();
-
-    for (let i = 1; i < rows.length; i++) {
-      const rowCode = String(rows[i][0] || '').trim().toLowerCase();
-      const rowName = String(rows[i][1] || '').trim();
-      if (rowCode && rowCode === code) {
-        return json_({ result: 'success', name: rowName || rowCode });
-      }
-    }
-    return json_({ result: 'not_found' });
-  }
-
+function doGet() {
   const sheet = getOrCreateSheet_(SHEET_WISHES, WISH_HEADERS);
   const rows = sheet.getDataRange().getValues();
   const wishes = [];

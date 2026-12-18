@@ -49,21 +49,11 @@ Kado digital: DANA `085743142287` a.n. Arya Maulana.
 ## Ucapan & RSVP (Google Sheets)
 
 Backend sudah tersambung: URL Web App Apps Script ada di `config.js` (`rsvpScriptUrl`), datanya
-di spreadsheet **RSVP ARYA & TITIN** dengan dua tab:
+di spreadsheet **RSVP ARYA & TITIN**, tab **Ucapan** (`Timestamp | Nama | Kehadiran | Ucapan`).
 
-- **Ucapan** — `Timestamp | Nama | Kehadiran | Ucapan` (diisi otomatis dari form tamu)
-- **Daftar Tamu** — `Kode | Nama` (diisi manual)
-
-Untuk link tamu ber-nama, isi **Daftar Tamu** lalu bagikan link dengan parameter `?to=kode`:
-
-| Kode | Nama |
-|---|---|
-| budi | Bapak Budi Santoso |
-| keluarga-wijaya | Keluarga Bapak Wijaya |
-
-Contoh: `https://dofisaputra.github.io/undangan-arya/?to=budi`.
-Jika `?to=` tidak ada atau kodenya tidak ada di sheet, cover menampilkan gunungan
-dan nama "Tamu Undangan".
+Nama tamu di cover diambil langsung dari parameter URL `?to=` (tanpa validasi sheet):
+contoh `https://dofisaputra.github.io/undangan-arya/?to=Bapak%20Budi%20Santoso`.
+Jika `?to=` tidak ada, cover menampilkan gunungan dan nama "Tamu Undangan".
 
 Kalau perlu deploy ulang / mengganti backend:
 1. Buat Google Spreadsheet baru (tab dibuat otomatis).

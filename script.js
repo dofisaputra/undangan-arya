@@ -149,30 +149,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (guestParam) {
         if (guestBlock) guestBlock.hidden = false;
-        if (guestNameEl) guestNameEl.hidden = false;
+        if (guestNameEl) {
+            guestNameEl.hidden = false;
+            guestNameEl.textContent = guestParam;
+        }
         if (apology) apology.hidden = false;
         if (coverGunungan) coverGunungan.hidden = true;
-
-        if (guestNameEl) {
-            const defaultGuestName = 'Tamu Undangan';
-            if (!scriptURL) {
-                guestNameEl.textContent = guestParam;
-            } else {
-                guestNameEl.textContent = 'Memuat...';
-                guestNameEl.classList.add('loading');
-                fetch(`${scriptURL}?action=guest&to=${encodeURIComponent(guestParam)}`)
-                    .then((r) => r.json())
-                    .then((data) => {
-                        guestNameEl.textContent = data.result === 'success' ? data.name : defaultGuestName;
-                    })
-                    .catch(() => {
-                        guestNameEl.textContent = defaultGuestName;
-                    })
-                    .finally(() => {
-                        guestNameEl.classList.remove('loading');
-                    });
-            }
-        }
     } else if (coverGunungan) {
         coverGunungan.hidden = false;
     }
